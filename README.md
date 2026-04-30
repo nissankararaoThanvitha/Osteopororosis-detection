@@ -206,16 +206,7 @@ python ensemble_bone_density.py
 * Mobile deployment
 * Clinical validation
 * Improved segmentation models
-
----
-
-## 👨‍💻 Team Members
-
-* Praneeth Potta
-* Danda Rishitha
-* Shanum Shazfa Shaik
-* Mahathi Popuri
-
+  
 ---
 
 ## ⭐ Conclusion
